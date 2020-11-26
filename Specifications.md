@@ -8,6 +8,8 @@ Deux vues seront disponibles, une vue avec granularité en semaines et une autre
 
 Il est possible de sauvegarder un projet (sérialiser) et de loader d'en loader un déserializer.
 
+Si le temps le permet, il sera aussi possible de mettre des jalons pour définir des deadlines de rendus du projet.
+
 EleGantt se veut simple est élégant et s'inspire de Gantt.io :
 
 ![image](https://user-images.githubusercontent.com/6802086/100354544-9e559f00-2ff0-11eb-9845-dea9ab9a10e5.png)
