@@ -1,5 +1,0 @@
-# Elegantt
-
-## Project overview
-
-## Objectives
