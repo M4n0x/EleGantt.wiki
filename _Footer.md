@@ -1,0 +1,1 @@
+Elegantt is a little C# project done for the .Net course at [He-Arc Neuchâtel](https://www.he-arc.ch/) by [Steve Mendes Reis](https://github.com/M4n0x) and [Maxime Welcklen](https://github.com/maximewel)
